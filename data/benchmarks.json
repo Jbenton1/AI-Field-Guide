@@ -1,0 +1,254 @@
+[
+  {
+    "id": "gpt-speed-gpt",
+    "name": "GPT-6.3 Astra",
+    "detail": "API · medium · five-day snapshot",
+    "model_id": "gpt",
+    "hardware_id": null,
+    "decode": 59.6,
+    "prefill": null,
+    "source_ids": [
+      "gpt-speed"
+    ],
+    "source_url": "https://journal.qualiteg.com/gpt-6-3-astra-guide/",
+    "date_observed": "2026-12-20",
+    "confidence": "Projection",
+    "context": null,
+    "prompt_tokens": null,
+    "runtime": "API",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "API"
+  },
+  {
+    "id": "claude-speed-claude",
+    "name": "Claude Opus 5.5",
+    "detail": "API · medium · default fallback",
+    "model_id": "claude",
+    "hardware_id": null,
+    "decode": 111,
+    "prefill": null,
+    "source_ids": [
+      "claude-speed"
+    ],
+    "source_url": "https://aistats.jonathanrreed.com/models/claude-opus-5-5-medium",
+    "date_observed": "2026-12-21",
+    "confidence": "Projection",
+    "context": null,
+    "prompt_tokens": null,
+    "runtime": "API",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "API"
+  },
+  {
+    "id": "bench-3090-q35-27",
+    "name": "RTX 3090",
+    "detail": "Qwen3.5 27B · Q4_K_M",
+    "model_id": "q35-27",
+    "hardware_id": "rtx3090",
+    "decode": 39.65,
+    "prefill": 1176.11,
+    "source_ids": [
+      "bench-3090"
+    ],
+    "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1rpwvq3/benchmarked_all_unsloth_qwen3527b_q4_models_on_a/",
+    "date_observed": "2026-12-20",
+    "confidence": "Single forum report",
+    "context": null,
+    "prompt_tokens": null,
+    "runtime": "community run",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "Q4_K_M"
+  },
+  {
+    "id": "bench-b70-q36",
+    "name": "Intel Arc Pro B70",
+    "detail": "Qwen3.6 27B · Q4_K_M · Vulkan",
+    "model_id": "q36",
+    "hardware_id": "b70",
+    "decode": 27.22,
+    "prefill": 700.44,
+    "source_ids": [
+      "bench-b70"
+    ],
+    "source_url": "https://www.reddit.com/r/LocalLLM/comments/1tligbb/intel_arc_pro_b70_performance_and_stability/",
+    "date_observed": "2026-12-20",
+    "confidence": "Single forum report",
+    "context": null,
+    "prompt_tokens": 512,
+    "runtime": "llama.cpp",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "Q4_K_M"
+  },
+  {
+    "id": "bench-5090-q36-nv",
+    "name": "RTX 5090",
+    "detail": "Qwen3.6 27B · NVFP4",
+    "model_id": "q36-nv",
+    "hardware_id": "rtx5090",
+    "decode": 73.62,
+    "prefill": 5546.93,
+    "source_ids": [
+      "bench-5090"
+    ],
+    "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1systb1/llamacpp_nvfp4_native_support_on_blackwell_from/",
+    "date_observed": "2026-12-20",
+    "confidence": "Single forum report",
+    "context": null,
+    "prompt_tokens": 512,
+    "runtime": "llama.cpp",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "NVFP4"
+  },
+  {
+    "id": "bench-halo-q36",
+    "name": "AMD Strix Halo",
+    "detail": "Qwen3.6 27B · Q6_K XL · Vulkan",
+    "model_id": "q36-q6",
+    "hardware_id": "halo",
+    "decode": 8.09,
+    "prefill": 155.89,
+    "source_ids": [
+      "bench-halo"
+    ],
+    "source_url": "https://github.com/hogeheer499-commits/strix-halo-guide/discussions/2",
+    "date_observed": "2026-12-20",
+    "confidence": "Single forum report",
+    "context": null,
+    "prompt_tokens": 5000,
+    "runtime": "llama.cpp",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "UD-Q6_K_XL"
+  },
+  {
+    "id": "bench-mac-gem3",
+    "name": "Apple M5 Max",
+    "detail": "48 GB · Gemma 3 27B · MLX 4-bit",
+    "model_id": "gem3-mlx",
+    "hardware_id": "m5-max-48",
+    "decode": 31.8,
+    "prefill": 854,
+    "source_ids": [
+      "bench-mac"
+    ],
+    "source_url": "https://github.com/emihiggins/m5-max-llm-bench",
+    "date_observed": "2026-12-20",
+    "confidence": "Reproducible bench",
+    "context": null,
+    "prompt_tokens": 512,
+    "runtime": "MLX",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "4-bit"
+  },
+  {
+    "id": "bench-mac-q3-a3",
+    "name": "Apple M5 Max",
+    "detail": "48 GB · Qwen3 30B-A3B · MLX 4-bit",
+    "model_id": "q3-a3-mlx",
+    "hardware_id": "m5-max-48",
+    "decode": 147.2,
+    "prefill": 3458,
+    "source_ids": [
+      "bench-mac"
+    ],
+    "source_url": "https://github.com/emihiggins/m5-max-llm-bench",
+    "date_observed": "2026-12-20",
+    "confidence": "Reproducible bench",
+    "context": null,
+    "prompt_tokens": 512,
+    "runtime": "MLX",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "4-bit"
+  },
+  {
+    "id": "bench-3060-llama2",
+    "name": "RTX 3060",
+    "detail": "Llama 2 7B · Q4_0 · older small model",
+    "model_id": "llama2",
+    "hardware_id": "rtx3060",
+    "decode": 76.92,
+    "prefill": 2407.67,
+    "source_ids": [
+      "bench-3060"
+    ],
+    "source_url": "https://github.com/mattngaw/cmphx",
+    "date_observed": "2026-12-20",
+    "confidence": "Reproducible bench",
+    "context": null,
+    "prompt_tokens": 512,
+    "runtime": "llama.cpp",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "Q4_0"
+  },
+  {
+    "id": "nv-bench-q36",
+    "name": "RTX 5090",
+    "detail": "Qwen3.5 / 3.6 27B · Q4_K_M · 4K",
+    "model_id": "q36",
+    "hardware_id": "rtx5090",
+    "decode": 62,
+    "prefill": 2900,
+    "source_ids": [
+      "nv-bench"
+    ],
+    "source_url": "https://insiderllm.com/guides/rtx-5090-local-ai-benchmarks/",
+    "date_observed": "2026-12-20",
+    "confidence": "Projection",
+    "context": 4096,
+    "prompt_tokens": null,
+    "runtime": "llama.cpp",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "Q4_K_M"
+  },
+  {
+    "id": "nv-bench-q36-32k",
+    "name": "RTX 5090",
+    "detail": "Qwen3.5 / 3.6 27B · Q4_K_M · 32K",
+    "model_id": "q36",
+    "hardware_id": "rtx5090",
+    "decode": 44,
+    "prefill": 1450,
+    "source_ids": [
+      "nv-bench"
+    ],
+    "source_url": "https://insiderllm.com/guides/rtx-5090-local-ai-benchmarks/",
+    "date_observed": "2026-12-20",
+    "confidence": "Projection",
+    "context": 32768,
+    "prompt_tokens": null,
+    "runtime": "llama.cpp",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "Q4_K_M"
+  },
+  {
+    "id": "nv-bench-q36-moe",
+    "name": "RTX 5090",
+    "detail": "Qwen3.6 35B-A3B · Q4_K_M · 4K",
+    "model_id": "q36-moe",
+    "hardware_id": "rtx5090",
+    "decode": 234,
+    "prefill": 6600,
+    "source_ids": [
+      "nv-bench"
+    ],
+    "source_url": "https://insiderllm.com/guides/rtx-5090-local-ai-benchmarks/",
+    "date_observed": "2026-12-20",
+    "confidence": "Projection",
+    "context": 4096,
+    "prompt_tokens": null,
+    "runtime": "llama.cpp",
+    "version": null,
+    "vram_used_gb": null,
+    "quant": "Q4_K_M"
+  }
+]

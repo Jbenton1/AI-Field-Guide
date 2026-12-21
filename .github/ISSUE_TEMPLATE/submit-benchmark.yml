@@ -1,0 +1,78 @@
+name: Submit a benchmark
+description: Share public evidence for the offline field guide.
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Use synthetic examples and clean public links. Never post secrets, private logs or security reports. See SECURITY.md."
+  - type: input
+    id: entry-0
+    attributes:
+      label: "Hardware ID"
+    validations:
+      required: true
+  - type: input
+    id: entry-1
+    attributes:
+      label: "Model ID"
+    validations:
+      required: true
+  - type: input
+    id: entry-2
+    attributes:
+      label: "Exact file and quantization"
+    validations:
+      required: true
+  - type: input
+    id: entry-3
+    attributes:
+      label: "Runtime and version"
+    validations:
+      required: true
+  - type: input
+    id: entry-4
+    attributes:
+      label: "Context length"
+    validations:
+      required: true
+  - type: input
+    id: entry-5
+    attributes:
+      label: "Prompt tokens"
+    validations:
+      required: true
+  - type: input
+    id: entry-6
+    attributes:
+      label: "Decode (output tok/s)"
+    validations:
+      required: true
+  - type: input
+    id: entry-7
+    attributes:
+      label: "Prefill (prompt tok/s)"
+    validations:
+      required: true
+  - type: input
+    id: entry-8
+    attributes:
+      label: "VRAM used in GB"
+    validations:
+      required: true
+  - type: input
+    id: entry-9
+    attributes:
+      label: "Date observed (YYYY-MM-DD)"
+    validations:
+      required: true
+  - type: input
+    id: entry-10
+    attributes:
+      label: "Proof URL (public log, screenshot, thread or specification)"
+    validations:
+      required: true
+  - type: input
+    id: entry-11
+    attributes:
+      label: "Source IDs or proposed unique ID"
+    validations:
+      required: true

@@ -1,0 +1,60 @@
+name: Add a model
+description: Share public evidence for the offline field guide.
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Use synthetic examples and clean public links. Never post secrets, private logs or security reports. See SECURITY.md."
+  - type: input
+    id: entry-0
+    attributes:
+      label: "Family, model ID and name"
+    validations:
+      required: true
+  - type: input
+    id: entry-1
+    attributes:
+      label: "Standard or modified, plus base model if edited"
+    validations:
+      required: true
+  - type: input
+    id: entry-2
+    attributes:
+      label: "Official repository URL"
+    validations:
+      required: true
+  - type: input
+    id: entry-3
+    attributes:
+      label: "Exact file, quantization and total GB"
+    validations:
+      required: true
+  - type: input
+    id: entry-4
+    attributes:
+      label: "License and context"
+    validations:
+      required: true
+  - type: input
+    id: entry-5
+    attributes:
+      label: "Memory tier and fit notes"
+    validations:
+      required: true
+  - type: input
+    id: entry-6
+    attributes:
+      label: "Date observed (YYYY-MM-DD)"
+    validations:
+      required: true
+  - type: input
+    id: entry-7
+    attributes:
+      label: "Proof URL (public log, screenshot, thread or specification)"
+    validations:
+      required: true
+  - type: input
+    id: entry-8
+    attributes:
+      label: "Source IDs or proposed unique ID"
+    validations:
+      required: true

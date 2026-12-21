@@ -1,0 +1,2106 @@
+[
+  {
+    "id": "tokens",
+    "title": "OpenAI · English token rule",
+    "source_url": "https://developers.openai.com/api/docs/tokenizer",
+    "confidence": "Official spec",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "gpt-speed",
+    "title": "GPT-6.3 Astra · Dec 14 rate snapshot via Qualiteg",
+    "source_url": "https://journal.qualiteg.com/gpt-6-3-astra-guide/",
+    "confidence": "Projection",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "claude-speed",
+    "title": "Opus 5.5 · medium setting via AI Stats",
+    "source_url": "https://aistats.jonathanrreed.com/models/claude-opus-5-5-medium",
+    "confidence": "Projection",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "bench-3090",
+    "title": "3090 · seven quantizations, March",
+    "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1rpwvq3/benchmarked_all_unsloth_qwen3527b_q4_models_on_a/",
+    "confidence": "Single forum report",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "bench-b70",
+    "title": "B70 · Vulkan, May",
+    "source_url": "https://www.reddit.com/r/LocalLLM/comments/1tligbb/intel_arc_pro_b70_performance_and_stability/",
+    "confidence": "Single forum report",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "bench-5090",
+    "title": "5090 · native NVFP4, May",
+    "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1systb1/llamacpp_nvfp4_native_support_on_blackwell_from/",
+    "confidence": "Single forum report",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "bench-halo",
+    "title": "Strix Halo · Radeon 8060S Vulkan",
+    "source_url": "https://github.com/hogeheer499-commits/strix-halo-guide/discussions/2",
+    "confidence": "Single forum report",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "pymupdf",
+    "title": "PyMuPDF · eight test files",
+    "source_url": "https://pymupdf.readthedocs.io/en/latest/app4.html",
+    "confidence": "Reproducible bench",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "jina",
+    "title": "Jina OCR · research throughput",
+    "source_url": "https://arxiv.org/abs/2609.03181",
+    "confidence": "Reproducible bench",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "aa-q4",
+    "title": "Qwen4 · independent index",
+    "source_url": "https://artificialanalysis.ai/models/qwen4-35b-a3b/",
+    "confidence": "Reproducible bench",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "aa-q38",
+    "title": "Qwen3.8 · independent index",
+    "source_url": "https://artificialanalysis.ai/models/qwen3-8-27b",
+    "confidence": "Reproducible bench",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "q38-card",
+    "title": "Qwen3.8 · model card",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+    "confidence": "Official spec",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "source-b70",
+    "title": "Intel B70 · specifications",
+    "source_url": "https://www.intel.com/content/www/us/en/products/sku/245797/intel-arc-pro-b70-graphics/specifications.html",
+    "confidence": "Official spec",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "b70-alt",
+    "title": "B70 · alternate setup, April",
+    "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1siar7y/intel_arc_pro_b70_32gb_performance_on_qwen3527bq4/",
+    "confidence": "Single forum report",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "openai",
+    "title": "OpenAI model directory",
+    "source_url": "https://developers.openai.com/api/docs/models",
+    "confidence": "Official spec",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "anthropic",
+    "title": "Anthropic model directory",
+    "source_url": "https://platform.claude.com/docs/en/models/overview",
+    "confidence": "Official spec",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "aa-claude",
+    "title": "Claude · check reasoning level before comparing",
+    "source_url": "https://artificialanalysis.ai/models/claude-opus-5-5",
+    "confidence": "Reproducible bench",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "aa-small",
+    "title": "Earlier Qwen & Gemma evaluation · April",
+    "source_url": "https://artificialanalysis.ai/articles/sub-32b-open-weights/",
+    "confidence": "Reproducible bench",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "bench-mac",
+    "title": "M5 Max · 48 GB, MLX",
+    "source_url": "https://github.com/emihiggins/m5-max-llm-bench",
+    "confidence": "Reproducible bench",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "bench-3060",
+    "title": "3060 · llama.cpp comparison table",
+    "source_url": "https://github.com/mattngaw/cmphx",
+    "confidence": "Reproducible bench",
+    "category": "Tests & APIs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "buy",
+    "title": "GPU buying guide",
+    "source_url": "https://insiderllm.com/guides/gpu-buying-guide-local-ai/",
+    "confidence": "Projection",
+    "category": "InsiderLLM",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "modified",
+    "title": "Modified models",
+    "source_url": "https://insiderllm.com/guides/best-uncensored-local-llms/",
+    "confidence": "Projection",
+    "category": "InsiderLLM",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "vram",
+    "title": "VRAM requirements",
+    "source_url": "https://insiderllm.com/guides/vram-requirements-local-llms/",
+    "confidence": "Projection",
+    "category": "InsiderLLM",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "nv-bench",
+    "title": "5090 benchmarks",
+    "source_url": "https://insiderllm.com/guides/rtx-5090-local-ai-benchmarks/",
+    "confidence": "Projection",
+    "category": "InsiderLLM",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "intel",
+    "title": "Intel B70",
+    "source_url": "https://insiderllm.com/guides/intel-32gb-vram-gpu-local-ai/",
+    "confidence": "Projection",
+    "category": "InsiderLLM",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "used",
+    "title": "Used 3090",
+    "source_url": "https://insiderllm.com/guides/used-rtx-3090-buying-guide/",
+    "confidence": "Projection",
+    "category": "InsiderLLM",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "budget",
+    "title": "Budget builds",
+    "source_url": "https://insiderllm.com/guides/budget-local-ai-pc-500/",
+    "confidence": "Projection",
+    "category": "InsiderLLM",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "hip",
+    "title": "AMD vs NVIDIA",
+    "source_url": "https://insiderllm.com/guides/rocm-vs-cuda-local-ai-2026/",
+    "confidence": "Projection",
+    "category": "InsiderLLM",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "source-p40",
+    "title": "NVIDIA Tesla P40",
+    "source_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/tesla-product-literature/184427-Tesla-P40-Datasheet-NV-Final-Letter-Web.pdf#page=1",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "rx79",
+    "title": "AMD RX 7900 XTX",
+    "source_url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "rx90",
+    "title": "AMD RX 9070 XT specifications",
+    "source_url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-9000-series/amd-radeon-rx-9070-xt.html",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "r97",
+    "title": "Radeon AI PRO R9700",
+    "source_url": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro.html",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "halo2",
+    "title": "Ryzen AI Halo shared memory",
+    "source_url": "https://www.amd.com/es/products/processors/desktops/ryzen/ryzen-ai-halo/ryzen-ai-max-plus-395.html",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "source-b65",
+    "title": "Intel B65",
+    "source_url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-03/datasheet-b65-gpu.pdf#page=3",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "r58",
+    "title": "NVIDIA CUDA driver matrix",
+    "source_url": "https://docs.nvidia.com/datacenter/tesla/drivers/latest/cuda-toolkit-driver-and-architecture-matrix.html",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "source-m5",
+    "title": "Apple M5 Pro and Max",
+    "source_url": "https://support.apple.com/en-us/126319",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "source-m4",
+    "title": "Apple M4 and M4 Pro",
+    "source_url": "https://support.apple.com/en-am/121555",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "apple",
+    "title": "Apple M4 Max",
+    "source_url": "https://support.apple.com/en-il/121553",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "newm",
+    "title": "Apple M5",
+    "source_url": "https://support.apple.com/en-us/126320",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "dgx",
+    "title": "NVIDIA DGX Spark",
+    "source_url": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "rocm",
+    "title": "AMD ROCm compatibility",
+    "source_url": "https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-7.2/docs/compatibility/compatibilityrad/windows/windows_compatibility.html",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "gp",
+    "title": "NVIDIA GeForce comparisons",
+    "source_url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "amd7",
+    "title": "AMD RX 7800 XT",
+    "source_url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html",
+    "confidence": "Official spec",
+    "category": "Hardware",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "pet",
+    "title": "Tokenizer fairness across languages",
+    "source_url": "https://arxiv.org/abs/2305.15425",
+    "confidence": "Reproducible bench",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "kv",
+    "title": "Mistral Small 4 • cache",
+    "source_url": "https://sebastianraschka.com/llm-architecture-gallery/models/mistral-small-4/",
+    "confidence": "Projection",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "kv2",
+    "title": "Kimi K2.6 • cache",
+    "source_url": "https://sebastianraschka.com/llm-architecture-gallery/models/kimi-k2-6/",
+    "confidence": "Projection",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "moe",
+    "title": "llama.cpp server options",
+    "source_url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+    "confidence": "Official spec",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "oss",
+    "title": "OpenAI • gpt-oss",
+    "source_url": "https://openai.com/index/introducing-gpt-oss/",
+    "confidence": "Official spec",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "source-qmax",
+    "title": "Qwen4-Max API",
+    "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max",
+    "confidence": "Official spec",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "mini-pcs",
+    "title": "r/MiniPCs • sustained thermals",
+    "source_url": "https://www.reddit.com/r/MiniPCs/comments/1qit6ae/pushing_a_mini_pc_to_120w_sustained_thermal_data/",
+    "confidence": "Single forum report",
+    "category": "Community",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "llama-cpp",
+    "title": "ggml-org/llama.cpp",
+    "source_url": "https://github.com/ggml-org/llama.cpp",
+    "confidence": "Official spec",
+    "category": "Runtimes",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "koboldcpp",
+    "title": "LostRuins/koboldcpp",
+    "source_url": "https://github.com/LostRuins/koboldcpp",
+    "confidence": "Official spec",
+    "category": "Runtimes",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "mlx-lm",
+    "title": "ml-explore/mlx-lm",
+    "source_url": "https://github.com/ml-explore/mlx-lm",
+    "confidence": "Official spec",
+    "category": "Runtimes",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "vllm",
+    "title": "vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm",
+    "confidence": "Official spec",
+    "category": "Runtimes",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "sglang",
+    "title": "sgl-project/sglang",
+    "source_url": "https://github.com/sgl-project/sglang",
+    "confidence": "Official spec",
+    "category": "Runtimes",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "whisper-cpp",
+    "title": "ggml-org/whisper.cpp",
+    "source_url": "https://github.com/ggml-org/whisper.cpp",
+    "confidence": "Official spec",
+    "category": "Runtimes",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "aa",
+    "title": "Artificial Analysis • open weights",
+    "source_url": "https://artificialanalysis.ai/models/open-source",
+    "confidence": "Reproducible bench",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "arena",
+    "title": "Arena • open comparisons",
+    "source_url": "https://arena.ai/leaderboard",
+    "confidence": "Reproducible bench",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "help",
+    "title": "OpenAI • counting tokens",
+    "source_url": "https://help.openai.com/en/articles/4936856",
+    "confidence": "Official spec",
+    "category": "Research & docs",
+    "date_observed": "2026-12-20"
+  },
+  {
+    "id": "repo-q38",
+    "title": "Qwen3.8 27B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+  },
+  {
+    "id": "base-q38",
+    "title": "Qwen3.8 27B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+  },
+  {
+    "id": "repo-gem26",
+    "title": "Gemma 4 26B A4B IT",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF"
+  },
+  {
+    "id": "base-gem26",
+    "title": "Gemma 4 26B A4B IT • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-4-26B-A4B-it"
+  },
+  {
+    "id": "repo-q3-4",
+    "title": "Qwen3 4B Instruct 2507",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF"
+  },
+  {
+    "id": "base-q3-4",
+    "title": "Qwen3 4B Instruct 2507 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+  },
+  {
+    "id": "repo-q4",
+    "title": "Qwen4 35B A3B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+    "id": "base-q4",
+    "title": "Qwen4 35B A3B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+    "id": "repo-q38-q8",
+    "title": "Qwen3.8 27B Q8",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+  },
+  {
+    "id": "base-q38-q8",
+    "title": "Qwen3.8 27B Q8 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+  },
+  {
+    "id": "repo-gem31-q8",
+    "title": "Gemma 4 31B Q8",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF"
+  },
+  {
+    "id": "base-gem31-q8",
+    "title": "Gemma 4 31B Q8 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-4-31B-it"
+  },
+  {
+    "id": "repo-gem31",
+    "title": "Gemma 4 31B IT",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF"
+  },
+  {
+    "id": "base-gem31",
+    "title": "Gemma 4 31B IT • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-4-31B-it"
+  },
+  {
+    "id": "repo-oss20",
+    "title": "gpt-oss 20B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF"
+  },
+  {
+    "id": "base-oss20",
+    "title": "gpt-oss 20B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/openai/gpt-oss-20b"
+  },
+  {
+    "id": "repo-llama70",
+    "title": "Llama 3.3 70B Instruct",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF"
+  },
+  {
+    "id": "base-llama70",
+    "title": "Llama 3.3 70B Instruct • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+  },
+  {
+    "id": "repo-ministral",
+    "title": "Ministral 3 14B 2512",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Ministral-3-14B-Instruct-2512-GGUF"
+  },
+  {
+    "id": "base-ministral",
+    "title": "Ministral 3 14B 2512 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"
+  },
+  {
+    "id": "repo-r1q32",
+    "title": "R1 Distill Qwen 32B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF"
+  },
+  {
+    "id": "base-r1q32",
+    "title": "R1 Distill Qwen 32B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
+  },
+  {
+    "id": "repo-q3-14",
+    "title": "Qwen3 14B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3-14B-GGUF"
+  },
+  {
+    "id": "base-q3-14",
+    "title": "Qwen3 14B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-14B"
+  },
+  {
+    "id": "repo-q3-8",
+    "title": "Qwen3 8B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3-8B-GGUF"
+  },
+  {
+    "id": "base-q3-8",
+    "title": "Qwen3 8B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-8B"
+  },
+  {
+    "id": "repo-llama3",
+    "title": "Llama 3.2 3B Instruct",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF"
+  },
+  {
+    "id": "base-llama3",
+    "title": "Llama 3.2 3B Instruct • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"
+  },
+  {
+    "id": "repo-q3-a3",
+    "title": "Qwen3 30B A3B 2507",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF"
+  },
+  {
+    "id": "base-q3-a3",
+    "title": "Qwen3 30B A3B 2507 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507"
+  },
+  {
+    "id": "repo-gem3",
+    "title": "Gemma 3 27B IT",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-3-27b-it-GGUF"
+  },
+  {
+    "id": "base-gem3",
+    "title": "Gemma 3 27B IT • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-3-27b-it"
+  },
+  {
+    "id": "repo-oss120",
+    "title": "gpt-oss 120B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF"
+  },
+  {
+    "id": "base-oss120",
+    "title": "gpt-oss 120B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/openai/gpt-oss-120b"
+  },
+  {
+    "id": "repo-q235",
+    "title": "Qwen3 235B A22B 2507",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3-235B-A22B-Instruct-2507-GGUF"
+  },
+  {
+    "id": "base-q235",
+    "title": "Qwen3 235B A22B 2507 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507"
+  },
+  {
+    "id": "repo-coder480",
+    "title": "Qwen3 Coder 480B A35B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3-Coder-480B-A35B-Instruct-GGUF"
+  },
+  {
+    "id": "base-coder480",
+    "title": "Qwen3 Coder 480B A35B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct"
+  },
+  {
+    "id": "repo-r1",
+    "title": "DeepSeek R1 0528",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/DeepSeek-R1-0528-GGUF"
+  },
+  {
+    "id": "base-r1",
+    "title": "DeepSeek R1 0528 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528"
+  },
+  {
+    "id": "repo-qflash",
+    "title": "Qwen3.8 Flash Next",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF"
+  },
+  {
+    "id": "base-qflash",
+    "title": "Qwen3.8 Flash Next • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+  },
+  {
+    "id": "repo-dsflash",
+    "title": "DeepSeek V4 Flash 0731",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF"
+  },
+  {
+    "id": "base-dsflash",
+    "title": "DeepSeek V4 Flash 0731 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
+  },
+  {
+    "id": "repo-coder30",
+    "title": "Qwen3 Coder 30B A3B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF"
+  },
+  {
+    "id": "base-coder30",
+    "title": "Qwen3 Coder 30B A3B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
+  },
+  {
+    "id": "repo-coder80",
+    "title": "Qwen3 Coder Next 80B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF"
+  },
+  {
+    "id": "base-coder80",
+    "title": "Qwen3 Coder Next 80B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-Next"
+  },
+  {
+    "id": "repo-devstral",
+    "title": "Devstral Small 2 24B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF"
+  },
+  {
+    "id": "base-devstral",
+    "title": "Devstral Small 2 24B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512"
+  },
+  {
+    "id": "repo-gem12",
+    "title": "Gemma 4 12B Unified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF"
+  },
+  {
+    "id": "base-gem12",
+    "title": "Gemma 4 12B Unified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-4-12B-it"
+  },
+  {
+    "id": "repo-glmflash",
+    "title": "GLM 5.3 Flash UD-Q4_K_XL",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF"
+  },
+  {
+    "id": "base-glmflash",
+    "title": "GLM 5.3 Flash UD-Q4_K_XL • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+  },
+  {
+    "id": "repo-ds1214",
+    "title": "DeepSeek V4.1 Flash 1214 UD-Q4_K_XL",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
+  },
+  {
+    "id": "base-ds1214",
+    "title": "DeepSeek V4.1 Flash 1214 UD-Q4_K_XL • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+    "id": "repo-q35-tiny",
+    "title": "Qwen3.5 0.8B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B"
+  },
+  {
+    "id": "repo-q35-2",
+    "title": "Qwen3.5 2B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-2B"
+  },
+  {
+    "id": "repo-q35-4",
+    "title": "Qwen3.5 4B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+  },
+  {
+    "id": "repo-q35-9",
+    "title": "Qwen3.5 9B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-9B"
+  },
+  {
+    "id": "repo-q35-27",
+    "title": "Qwen3.5 27B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-27B"
+  },
+  {
+    "id": "repo-q35-moe",
+    "title": "Qwen3.5 35B A3B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
+  },
+  {
+    "id": "repo-q36",
+    "title": "Qwen3.6 27B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.6-27B"
+  },
+  {
+    "id": "repo-q36-nv",
+    "title": "Qwen3.6 27B NVFP4",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.6-27B"
+  },
+  {
+    "id": "repo-q36-moe",
+    "title": "Qwen3.6 35B A3B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+  },
+  {
+    "id": "repo-q122",
+    "title": "Qwen3.5 122B A10B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B"
+  },
+  {
+    "id": "repo-q397",
+    "title": "Qwen3.5 397B A17B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B"
+  },
+  {
+    "id": "repo-q3-32",
+    "title": "Qwen3 32B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-32B"
+  },
+  {
+    "id": "repo-gem-e2",
+    "title": "gemma 4 E2B it",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-4-E2B-it"
+  },
+  {
+    "id": "repo-gem-e4",
+    "title": "gemma 4 E4B it",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-4-E4B-it"
+  },
+  {
+    "id": "repo-r1l70",
+    "title": "DeepSeek R1 Distill Llama 70B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+  },
+  {
+    "id": "repo-mistral24",
+    "title": "Mistral Small 24B Instruct 2501",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501"
+  },
+  {
+    "id": "repo-mistral-base",
+    "title": "Mistral Small 24B Base 2501",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501"
+  },
+  {
+    "id": "repo-mistral119",
+    "title": "Mistral Small 4 119B 2603",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"
+  },
+  {
+    "id": "repo-llama8",
+    "title": "Llama 3.1 8B Instruct",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+  },
+  {
+    "id": "repo-llama2",
+    "title": "Llama 2 7b hf",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/meta-llama/Llama-2-7b-hf"
+  },
+  {
+    "id": "repo-scout",
+    "title": "Llama 4 Scout 17B 16E Instruct",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct"
+  },
+  {
+    "id": "repo-glm47",
+    "title": "GLM 4.7 Flash",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
+  },
+  {
+    "id": "repo-seed",
+    "title": "Seed OSS 36B Base",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base"
+  },
+  {
+    "id": "repo-inkling",
+    "title": "Inkling 2 Mini",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+  },
+  {
+    "id": "repo-nano",
+    "title": "NVIDIA Nemotron 3 Nano 30B A3B BF16",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+  },
+  {
+    "id": "repo-super",
+    "title": "NVIDIA Nemotron 3 Super 120B A12B FP8",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8"
+  },
+  {
+    "id": "repo-ultra",
+    "title": "NVIDIA Nemotron 3 Ultra 550B A55B NVFP4",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4"
+  },
+  {
+    "id": "repo-kimi26",
+    "title": "Kimi K2.6",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/moonshotai/Kimi-K2.6"
+  },
+  {
+    "id": "repo-kimi31",
+    "title": "Kimi K3.1 Pro",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+  },
+  {
+    "id": "repo-glm5",
+    "title": "GLM 5",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/zai-org/GLM-5"
+  },
+  {
+    "id": "repo-glm53",
+    "title": "GLM 5.3",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/zai-org/GLM-5.3"
+  },
+  {
+    "id": "repo-large4",
+    "title": "Mistral Large 4 1T A52B",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B"
+  },
+  {
+    "id": "repo-ergo",
+    "title": "Ergo",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Amazon-FMR/Ergo"
+  },
+  {
+    "id": "repo-hy4",
+    "title": "Hy4 base",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/tencent/Hy4-base"
+  },
+  {
+    "id": "repo-minimax",
+    "title": "MiniMax M2.7",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7"
+  },
+  {
+    "id": "repo-dspro",
+    "title": "DeepSeek V4 Pro",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+  },
+  {
+    "id": "repo-edit-q38",
+    "title": "Qwen3.8 27B • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-Qwen3.8-27B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-q38",
+    "title": "Qwen3.8 27B • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+  },
+  {
+    "id": "repo-edit-coder30",
+    "title": "Qwen3 Coder 30B A3B • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-coder30",
+    "title": "Qwen3 Coder 30B A3B • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
+  },
+  {
+    "id": "repo-edit-q3-14-v2",
+    "title": "Qwen3 14B v2 • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-Qwen3-14B-abliterated-v2-GGUF"
+  },
+  {
+    "id": "base-edit-q3-14-v2",
+    "title": "Qwen3 14B v2 • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-14B"
+  },
+  {
+    "id": "repo-edit-q3-a3",
+    "title": "Qwen3 30B A3B • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Qwen3-30B-A3B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-q3-a3",
+    "title": "Qwen3 30B A3B • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507"
+  },
+  {
+    "id": "repo-edit-llama70",
+    "title": "Llama 3.3 70B Instruct • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Llama-3.3-70B-Instruct-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-llama70",
+    "title": "Llama 3.3 70B Instruct • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+  },
+  {
+    "id": "repo-edit-r1q32",
+    "title": "R1 Distill Qwen 32B • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-r1q32",
+    "title": "R1 Distill Qwen 32B • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
+  },
+  {
+    "id": "repo-edit-gem3",
+    "title": "Gemma 3 27B IT • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/gemma-3-27b-it-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-gem3",
+    "title": "Gemma 3 27B IT • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-3-27b-it"
+  },
+  {
+    "id": "repo-edit-q3-32",
+    "title": "Qwen3 32B • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Qwen3-32B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-q3-32",
+    "title": "Qwen3 32B • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-32B"
+  },
+  {
+    "id": "repo-edit-q3-8",
+    "title": "Qwen3 8B Heretic • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Qwen3-8B-heretic-GGUF"
+  },
+  {
+    "id": "base-edit-q3-8",
+    "title": "Qwen3 8B Heretic • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-8B"
+  },
+  {
+    "id": "repo-edit-q3-4",
+    "title": "Qwen3 4B • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Qwen3-4B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-q3-4",
+    "title": "Qwen3 4B • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+  },
+  {
+    "id": "repo-edit-llama3",
+    "title": "Llama 3.2 3B Instruct • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-llama3",
+    "title": "Llama 3.2 3B Instruct • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"
+  },
+  {
+    "id": "repo-edit-coder80",
+    "title": "Huihui Coder Next 80B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/bartowski/huihui-ai_Qwen3-Coder-Next-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-coder80",
+    "title": "Huihui Coder Next 80B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-Next"
+  },
+  {
+    "id": "repo-edit-glm47",
+    "title": "GLM 4.7 Flash modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-GLM-4.7-Flash-abliterated-i1-GGUF"
+  },
+  {
+    "id": "base-edit-glm47",
+    "title": "GLM 4.7 Flash modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
+  },
+  {
+    "id": "repo-edit-q35-4",
+    "title": "Qwen3.5 4B edit",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-q35-4",
+    "title": "Qwen3.5 4B edit • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+  },
+  {
+    "id": "repo-edit-q4",
+    "title": "Huihui Qwen4 35B edit",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-q4",
+    "title": "Huihui Qwen4 35B edit • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+    "id": "repo-edit-q38-q8",
+    "title": "Huihui Qwen3.8 27B Q8",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-Qwen3.8-27B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-q38-q8",
+    "title": "Huihui Qwen3.8 27B Q8 • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+  },
+  {
+    "id": "repo-edit-mistral24",
+    "title": "Mistral Small 24B 2501 • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Mistral-Small-24B-Instruct-2501-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-mistral24",
+    "title": "Mistral Small 24B 2501 • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501"
+  },
+  {
+    "id": "repo-edit-q3-14",
+    "title": "Qwen3 14B • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Qwen3-14B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-q3-14",
+    "title": "Qwen3 14B • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-14B"
+  },
+  {
+    "id": "repo-edit-r1l70",
+    "title": "R1 Distill Llama 70B • modified",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-r1l70",
+    "title": "R1 Distill Llama 70B • modified • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+  },
+  {
+    "id": "repo-edit-oss20",
+    "title": "GPT-OSS 20B Heretic NEO",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf"
+  },
+  {
+    "id": "base-edit-oss20",
+    "title": "GPT-OSS 20B Heretic NEO • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/openai/gpt-oss-20b"
+  },
+  {
+    "id": "repo-edit-q36-moe",
+    "title": "Qwen3.6 35B MTP edit",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF"
+  },
+  {
+    "id": "base-edit-q36-moe",
+    "title": "Qwen3.6 35B MTP edit • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+  },
+  {
+    "id": "repo-edit-gem31",
+    "title": "Gemma 4 31B edit",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-gemma-4-31B-it-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-gem31",
+    "title": "Gemma 4 31B edit • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-4-31B-it"
+  },
+  {
+    "id": "repo-edit-gem12",
+    "title": "Gemma 4 12B edit",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-gemma-4-12B-it-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-gem12",
+    "title": "Gemma 4 12B edit • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/google/gemma-4-12B-it"
+  },
+  {
+    "id": "repo-edit-dsflash",
+    "title": "DeepSeek V4 Flash 0731 edit",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF"
+  },
+  {
+    "id": "base-edit-dsflash",
+    "title": "DeepSeek V4 Flash 0731 edit • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
+  },
+  {
+    "id": "repo-hermes",
+    "title": "Hermes 4.3 36B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF"
+  },
+  {
+    "id": "base-hermes",
+    "title": "Hermes 4.3 36B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base"
+  },
+  {
+    "id": "repo-dolphin8",
+    "title": "Dolphin 3.0 Llama 8B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/bartowski/Dolphin3.0-Llama3.1-8B-GGUF"
+  },
+  {
+    "id": "base-dolphin8",
+    "title": "Dolphin 3.0 Llama 8B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+  },
+  {
+    "id": "repo-dolphin24",
+    "title": "Dolphin 3.0 Mistral 24B",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Dolphin3.0-Mistral-24B-GGUF"
+  },
+  {
+    "id": "base-dolphin24",
+    "title": "Dolphin 3.0 Mistral 24B • upstream",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501"
+  },
+  {
+    "id": "repo-qwen3-8-27b-modified-projector",
+    "title": "Qwen3.8 27B • modified • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-Qwen3.8-27B-abliterated-GGUF"
+  },
+  {
+    "id": "repo-qwen3-8-27b-standard-projector",
+    "title": "Qwen3.8 27B • standard • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+  },
+  {
+    "id": "repo-gemma-4-26b-a4b-it-standard-projector",
+    "title": "Gemma 4 26B A4B IT • standard • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF"
+  },
+  {
+    "id": "repo-gemma-3-27b-it-modified-projector",
+    "title": "Gemma 3 27B IT • modified • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/gemma-3-27b-it-abliterated-GGUF"
+  },
+  {
+    "id": "repo-qwen4-35b-a3b-projector",
+    "title": "Qwen4 35B A3B • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+    "id": "repo-gemma-4-12b-unified-projector",
+    "title": "Gemma 4 12B Unified • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF"
+  },
+  {
+    "id": "repo-devstral-small-2-24b-projector",
+    "title": "Devstral Small 2 24B • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF"
+  },
+  {
+    "id": "repo-qwen3-5-4b-edit-projector",
+    "title": "Qwen3.5 4B edit • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF"
+  },
+  {
+    "id": "repo-huihui-qwen4-35b-edit-projector",
+    "title": "Huihui Qwen4 35B edit • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
+  },
+  {
+    "id": "repo-gemma-4-31b-it-standard-projector",
+    "title": "Gemma 4 31B IT • standard • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF"
+  },
+  {
+    "id": "repo-ministral-3-14b-2512-standard-projector",
+    "title": "Ministral 3 14B 2512 • standard • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Ministral-3-14B-Instruct-2512-GGUF"
+  },
+  {
+    "id": "repo-qwen3-6-35b-mtp-edit-projector",
+    "title": "Qwen3.6 35B MTP edit • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF"
+  },
+  {
+    "id": "repo-gemma-4-31b-edit-projector",
+    "title": "Gemma 4 31B edit • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-gemma-4-31B-it-abliterated-GGUF"
+  },
+  {
+    "id": "repo-gemma-4-12b-edit-projector",
+    "title": "Gemma 4 12B edit • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/mradermacher/Huihui-gemma-4-12B-it-abliterated-GGUF"
+  },
+  {
+    "id": "repo-qwen3-8-flash-next-projector",
+    "title": "Qwen3.8 Flash Next • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF"
+  },
+  {
+    "id": "repo-gemma-3-27b-it-standard-projector",
+    "title": "Gemma 3 27B IT • standard • projector",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/unsloth/gemma-3-27b-it-GGUF"
+  },
+  {
+    "id": "repo-whisper-base-english-ggml",
+    "title": "Whisper base English GGML",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/ggerganov/whisper.cpp"
+  },
+  {
+    "id": "repo-whisper-large-v3-ggml",
+    "title": "Whisper large v3 GGML",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/ggerganov/whisper.cpp"
+  },
+  {
+    "id": "repo-embeddinggemma-300m",
+    "title": "EmbeddingGemma 300M",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/ggml-org/embeddinggemma-300M-GGUF"
+  },
+  {
+    "id": "repo-koboldcpp-v1-126-2-linux-x86-64",
+    "title": "KoboldCpp v1.126.2 • Linux x86-64",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/LostRuins/koboldcpp"
+  },
+  {
+    "id": "repo-koboldcpp-v1-126-2-macos-apple-silicon",
+    "title": "KoboldCpp v1.126.2 • macOS Apple silicon",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/LostRuins/koboldcpp"
+  },
+  {
+    "id": "repo-koboldcpp-v1-126-2-windows-x86-64",
+    "title": "KoboldCpp v1.126.2 • Windows x86-64",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/LostRuins/koboldcpp"
+  },
+  {
+    "id": "repo-7-zip-26-06-linux-x86-64",
+    "title": "7-Zip 26.06 • Linux x86-64",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/ip7z/7zip"
+  },
+  {
+    "id": "repo-7-zip-26-06-macos-apple-silicon",
+    "title": "7-Zip 26.06 • macOS Apple silicon",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/ip7z/7zip"
+  },
+  {
+    "id": "repo-7-zip-26-06-windows-x86-64",
+    "title": "7-Zip 26.06 • Windows x86-64",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/ip7z/7zip"
+  },
+  {
+    "id": "repo-koboldcpp-v1-126-2-windows-x64-cuda",
+    "title": "KoboldCpp v1.126.2 Windows x64 CUDA",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/LostRuins/koboldcpp"
+  },
+  {
+    "id": "repo-koboldcpp-v1-126-2-linux-x64-cuda",
+    "title": "KoboldCpp v1.126.2 Linux x64 CUDA",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/LostRuins/koboldcpp"
+  },
+  {
+    "id": "repo-koboldcpp-v1-126-2-windows-x64-old-pc",
+    "title": "KoboldCpp v1.126.2 Windows x64 old-PC",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://github.com/LostRuins/koboldcpp"
+  },
+  {
+    "id": "repo-whisper-large-v3-turbo-ggml",
+    "title": "Whisper large v3 turbo GGML",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/ggerganov/whisper.cpp"
+  },
+  {
+    "id": "repo-bge-m3-embedding-q8-0-gguf",
+    "title": "BGE-M3 embedding Q8_0 GGUF",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/gpustack/bge-m3-GGUF"
+  },
+  {
+    "id": "repo-bge-reranker-v2-m3-q8-0-gguf",
+    "title": "BGE reranker v2 M3 Q8_0 GGUF",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/gpustack/bge-reranker-v2-m3-GGUF"
+  },
+  {
+    "id": "repo-glm-ocr-q8-0-gguf",
+    "title": "GLM-OCR Q8_0 GGUF",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/ggml-org/GLM-OCR-GGUF"
+  },
+  {
+    "id": "repo-glm-ocr-projector-q8-0",
+    "title": "GLM-OCR projector Q8_0",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/ggml-org/GLM-OCR-GGUF"
+  },
+  {
+    "id": "repo-kokoro-82m-v1-0-onnx-model",
+    "title": "Kokoro 82M v1.0 ONNX model",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+    "id": "repo-piper-voice-en-us-lessac-medium",
+    "title": "Piper voice en_US lessac medium",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/rhasspy/piper-voices"
+  },
+  {
+    "id": "repo-stable-diffusion-xl-base-1-0",
+    "title": "Stable Diffusion XL base 1.0",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+  },
+  {
+    "id": "repo-flux-1-schnell-q4-k-s-gguf",
+    "title": "FLUX.1 schnell Q4_K_S GGUF",
+    "category": "Model cards",
+    "confidence": "Projection",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/city96/FLUX.1-schnell-gguf"
+  },
+  {
+    "id": "repo-gpt",
+    "title": "GPT-6.3 Astra",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://developers.openai.com/api/docs/models"
+  },
+  {
+    "id": "repo-claude",
+    "title": "Claude Opus 5.5",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://platform.claude.com/docs/en/models/overview"
+  },
+  {
+    "id": "repo-qmax",
+    "title": "Qwen4 Max",
+    "category": "Model cards",
+    "confidence": "Official spec",
+    "date_observed": "2026-12-20",
+    "source_url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max"
+  },
+  {
+    "id": "repo-kimi3",
+    "title": "Kimi K3",
+    "category": "Model cards",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/moonshotai/Kimi-K3",
+    "confidence": "Official spec"
+  },
+  {
+    "id": "repo-minimax-m4",
+    "title": "MiniMax M4",
+    "category": "Model cards",
+    "date_observed": "2026-12-20",
+    "source_url": "https://platform.minimax.io/docs/api-reference/api-overview",
+    "confidence": "Official spec"
+  },
+  {
+    "id": "repo-huihui9",
+    "title": "Huihui Qwen3.5 9B",
+    "category": "Model cards",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+    "confidence": "Projection"
+  },
+  {
+    "id": "repo-huihui27",
+    "title": "Huihui Qwen3.5 27B",
+    "category": "Model cards",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-27B-abliterated",
+    "confidence": "Projection"
+  },
+  {
+    "id": "repo-huihuigem",
+    "title": "Huihui Gemma 4 26B-A4B",
+    "category": "Model cards",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-26B-A4B-it-abliterated",
+    "confidence": "Projection"
+  },
+  {
+    "id": "repo-open-q4",
+    "title": "Open Uncensored Qwen4 35B-A3B",
+    "category": "Model cards",
+    "date_observed": "2026-12-20",
+    "source_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+    "confidence": "Projection"
+  },
+  {
+    "id": "agtrial",
+    "title": "AI71 · agricultural question answering",
+    "source_url": "https://huggingface.co/AI71ai/agrillm-Qwen3-30B-A3B",
+    "confidence": "Official spec",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "agweights",
+    "title": "AI71 · checkpoint files",
+    "source_url": "https://huggingface.co/AI71ai/agrillm-Qwen3-30B-A3B/tree/main",
+    "confidence": "Official spec",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "mgtrial",
+    "title": "Google · MedGemma 1 comparisons",
+    "source_url": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card-v1",
+    "confidence": "Official spec",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "mgweights",
+    "title": "Unsloth · MedGemma conversion",
+    "source_url": "https://huggingface.co/unsloth/medgemma-4b-it-GGUF/tree/main",
+    "confidence": "Official spec",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "onco",
+    "title": "PanCanBench · oncology evaluation study",
+    "source_url": "https://arxiv.org/abs/2603.01343",
+    "confidence": "Reproducible bench",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "agtest",
+    "title": "AgriEval · Chinese agricultural questions",
+    "source_url": "https://arxiv.org/abs/2507.21773",
+    "confidence": "Reproducible bench",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "gemstudy",
+    "title": "DeepMind · Gemma 4 tests",
+    "source_url": "https://ai.google.dev/gemma/docs/core/model_card_4",
+    "confidence": "Official spec",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "devstudy",
+    "title": "Mistral · Devstral Small 2 tests",
+    "source_url": "https://mistral.ai/news/devstral-2-vibe-cli",
+    "confidence": "Official spec",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "rtests",
+    "title": "DeepSeek · distillation experiments",
+    "source_url": "https://github.com/deepseek-ai/DeepSeek-R1",
+    "confidence": "Official spec",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "coderpos",
+    "title": "Coder Next · tool use in two editors",
+    "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1qz5uww/qwen3_coder_next_as_first_usable_coding_model_60/",
+    "confidence": "Single forum report",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "coderneg",
+    "title": "Coder Next · prompt delay on Mac Studio",
+    "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1rc1ra2/my_realworld_qwen3codenext_local_coding_test_so/",
+    "confidence": "Single forum report",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  },
+  {
+    "id": "ostudy",
+    "title": "OpenAI · open weight training and tests",
+    "source_url": "https://openai.com/index/introducing-gpt-oss/",
+    "confidence": "Official spec",
+    "category": "Work matching",
+    "date_observed": "2026-12-21"
+  }
+]

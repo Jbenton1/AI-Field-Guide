@@ -1,0 +1,122 @@
+[
+  {
+    "id": "chat",
+    "name": "Everyday chat",
+    "info": "Write, explain and brainstorm",
+    "note": "Try a short request and a multi-turn conversation.",
+    "model_id": "q35-9",
+    "helper_gb": 0
+  },
+  {
+    "id": "school",
+    "name": "School & family",
+    "info": "Separate logins for each person",
+    "note": "Use original models with separate accounts. Keep school users away from admin tools, private files and home controls.",
+    "model_id": "q35-9",
+    "helper_gb": 0
+  },
+  {
+    "id": "code",
+    "name": "Build websites & apps",
+    "info": "Write code, test and revise",
+    "note": "Test the code in a separate project before connecting tools.",
+    "model_id": "coder30",
+    "helper_gb": 0
+  },
+  {
+    "id": "research",
+    "name": "Research & long papers",
+    "info": "Compare sources and draft reports",
+    "note": "Check quotations and citations against the original documents.",
+    "model_id": "q38",
+    "helper_gb": 0
+  },
+  {
+    "id": "pdf",
+    "name": "Search my PDFs",
+    "info": "Find passages and cite the page",
+    "note": "BGE-M3 and a reranker can find useful chunks. Keep a local index on SSD and test page citations.",
+    "model_id": "q35-9",
+    "helper_gb": 2
+  },
+  {
+    "id": "ocr",
+    "name": "Read scanned files",
+    "info": "Turn images into searchable text",
+    "note": "GLM-OCR is an option. Check the extracted tables and handwriting. CPU-only OCR is also possible.",
+    "model_id": null,
+    "helper_gb": 4
+  },
+  {
+    "id": "voice",
+    "name": "Voice assistant",
+    "info": "Listen, answer and speak",
+    "note": "Whisper turns audio into text. Piper or Kokoro speaks the response. Test microphone delay separately.",
+    "model_id": "q35-9",
+    "helper_gb": 4
+  },
+  {
+    "id": "art",
+    "name": "Generate images",
+    "info": "Run an image workflow locally",
+    "note": "SDXL is the starting point. ComfyUI workflows vary. Allow more room for FLUX and high resolution.",
+    "model_id": null,
+    "helper_gb": 8
+  },
+  {
+    "id": "agents",
+    "name": "Agents & automation",
+    "info": "Use tools for multi-step work",
+    "note": "Start with one agent and add a critic after the basic workflow works.",
+    "model_id": "q4",
+    "helper_gb": 0
+  },
+  {
+    "id": "home",
+    "name": "Home controls",
+    "info": "Voice or text commands",
+    "note": "Use Home Assistant with limited permissions. Keep physical controls available.",
+    "model_id": "q35-4",
+    "helper_gb": 0
+  },
+  {
+    "id": "archive",
+    "name": "Offline library",
+    "info": "Reference books, maps and classes",
+    "note": "Compare Kiwix, Kolibri, NOMAD, PAI and Offline Emergency Library. Preserve tools, licenses and checksums. Test restoration with the network off.",
+    "model_id": null,
+    "helper_gb": 0
+  },
+  {
+    "id": "nas",
+    "name": "Photo backup & streaming",
+    "info": "Store family files and serve media",
+    "note": "Plan NAS capacity, separate backups and compatible video decoding. Storage alone does not require an AI card.",
+    "model_id": null,
+    "helper_gb": 0
+  },
+  {
+    "id": "large",
+    "name": "Large-model experiments",
+    "info": "Try a dense 70B model",
+    "note": "Llama 3.3 70B Q4 is the example. Test RAM offload if the full model does not fit.",
+    "model_id": "llama70",
+    "helper_gb": 0
+  },
+  {
+    "id": "train",
+    "name": "Fine-tuning",
+    "info": "Adapt a model to examples",
+    "note": "Training needs its own test. Parameter count, sequence length, optimizer and adapter method determine memory. No training fit is claimed.",
+    "model_id": null,
+    "helper_gb": 0
+  },
+  {
+    "id": "vision",
+    "name": "Local vision",
+    "info": "Ask questions about pictures",
+    "note": "Gemma 4 12B plus a matching vision helper is a starting point. Image resolution changes memory use.",
+    "model_id": "gem12",
+    "helper_gb": 2
+  }
+]

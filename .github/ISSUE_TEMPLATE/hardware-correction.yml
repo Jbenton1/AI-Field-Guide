@@ -1,0 +1,48 @@
+name: Correct hardware
+description: Share public evidence for the offline field guide.
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Use synthetic examples and clean public links. Never post secrets, private logs or security reports. See SECURITY.md."
+  - type: input
+    id: entry-0
+    attributes:
+      label: "Hardware ID"
+    validations:
+      required: true
+  - type: input
+    id: entry-1
+    attributes:
+      label: "Field to fix and existing value"
+    validations:
+      required: true
+  - type: input
+    id: entry-2
+    attributes:
+      label: "Proposed correction"
+    validations:
+      required: true
+  - type: input
+    id: entry-3
+    attributes:
+      label: "Purchase type, condition and price date if applicable"
+    validations:
+      required: true
+  - type: input
+    id: entry-4
+    attributes:
+      label: "Date observed (YYYY-MM-DD)"
+    validations:
+      required: true
+  - type: input
+    id: entry-5
+    attributes:
+      label: "Official specification URL"
+    validations:
+      required: true
+  - type: input
+    id: entry-6
+    attributes:
+      label: "Source IDs or proposed unique ID"
+    validations:
+      required: true

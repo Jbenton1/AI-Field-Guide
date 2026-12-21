@@ -1,0 +1,12 @@
+const {chromium}=require('playwright'),assert=require('assert')
+;(async()=>{let browser=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined});try{
+let p=await browser.newPage({offline:true}),errors=[];p.setDefaultTimeout(1800);p.on('pageerror',e=>{errors.push(e);console.log(e.message)});await p.goto(require('url').pathToFileURL(require('path').resolve('dist/AI-Field-Guide-v5.2.html')).href)
+let click=x=>p.locator(x).first().click(),go=k=>click('#nav [data-go="'+k+'"]'),read=x=>p.locator(x).innerText()
+await go('work');console.log(await p.locator('.match').count());await click('[data-work=ag]');assert((await read('#chart')).includes('AgriLLM'));await click('[data-choose=agrillm]');await go('hardware');await click('[data-machine=rtx3090]');await click('[data-slot="1"]');await go('build');await click('[data-preset=research]');await click('[data-slot="2"]');await click('[data-preset=developer]');await go('compare');await p.reload();console.log((await read('#comparison')).slice(0,380));assert.equal(await p.locator('#comparison article ul').count(),6)
+await click('[data-clear="1"]');await click('#clearDialog [value=cancel]');assert.equal(await p.locator('#comparison article ul').count(),6)
+await click('[data-clear="1"]');await click('#clearYes');await p.waitForFunction(()=>slots[1]===null&&slots[2]&&slots[0]);assert.equal(await p.locator('#comparison article ul').count(),4)
+await go('models');for(let t of ['modified','remote','helper','standard']){await click('[data-type='+t+']');if(t==='modified'){await p.selectOption('#subtype','Heretic');assert.equal(await p.locator('#modelList article').count(),2)}
+console.log(t,(await read('#modelList')).slice(0,75));await click('#modelList .info');assert(await p.isVisible('#tip'))}
+for(let width of [375,1280]){await p.setViewportSize({width,height:820});for(let k of ['work','hardware','models','compare','speed','agents','docs','sources','build']){await go(k);if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth))console.log('overflow',width,k);if(await p.locator('#slots [data-reset]').count())await click('#slots [data-reset]')}}
+await click('[data-clear=all]');await click('#clearYes');await p.waitForFunction(()=>slots.every(x=>!x));await p.reload();assert(await p.evaluate(()=>slots.every(x=>!x)&&!plan(state).main));assert(!errors.length);console.log('OK')
+}finally{await browser.close()}})()
